@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="EarnNova is an online task platform where people can discover opportunities and complete tasks.">
+  <title>EarnNova - Work Smart, Earn More</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f8fc;
+      color: #172033;
+      line-height: 1.6;
+    }
+    header {
+      background: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 12px #0000000d;
+    }
+    .logo { font-size: 27px; font-weight: 800; color: #087e55; }
+    nav a {
+      text-decoration: none;
+      color: #263449;
+      margin-left: 20px;
+      font-weight: 600;
+    }
+    .hero {
+      text-align: center;
+      padding: 85px 20px;
+      background: linear-gradient(135deg, #e5fff2, #eaf2ff);
+    }
+    .hero h1 { font-size: clamp(34px, 6vw, 55px); margin-bottom: 15px; }
+    .hero h1 span { color: #07865b; }
+    .hero p { max-width: 600px; margin: 0 auto 25px; color: #526176; }
+    .btn {
+      display: inline-block;
+      padding: 13px 25px;
+      border-radius: 9px;
+      background: #07865b;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      margin: 5px;
+    }
+    .btn.light { background: white; color: #07865b; border: 1px solid #07865b; }
+    section { padding: 55px 7%; }
+    .heading { text-align: center; margin-bottom: 30px; }
+    .heading h2 { font-size: 30px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 4px 18px #00000009;
+    }
+    .card h3 { color: #087e55; margin-bottom: 10px; }
+    .card p { color: #64748b; }
+    .steps { background: #eaf5ef; }
+    .contact { text-align: center; }
+    footer {
+      text-align: center;
+      background: #142a25;
+      color: white;
+      padding: 25px 15px;
+    }
+    footer a { color: #a7f3d0; }
+    @media(max-width: 600px) {
+      header { padding: 15px 5%; flex-wrap: wrap; gap: 10px; }
+      nav a { margin-left: 8px; font-size: 13px; }
+      .hero { padding: 60px 15px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">EarnNova</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#tasks">Tasks</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <h1>Welcome to <span>EarnNova</span></h1>
+    <p>Discover online work opportunities, complete tasks and build your skills. Work smart, earn more!</p>
+    <a href="#tasks" class="btn">Explore Tasks</a>
+    <a href="#about" class="btn light">Learn More</a>
+  </section>
+
+  <section id="tasks">
+    <div class="heading">
+      <h2>Explore Opportunities</h2>
+      <p>Discover different types of online work.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>📝 Data Entry</h3>
+        <p>Find data entry and typing opportunities.</p>
+      </div>
+      <div class="card">
+        <h3>📊 Surveys</h3>
+        <p>Explore legitimate survey opportunities.</p>
+      </div>
+      <div class="card">
+        <h3>💻 Online Tasks</h3>
+        <p>Discover simple digital tasks and projects.</p>
+      </div>
+      <div class="card">
+        <h3>✍️ Writing</h3>
+        <p>Explore writing and content opportunities.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="about">
+    <div class="heading">
+      <h2>How It Works</h2>
+      <p>Getting started is simple.</p>
+    </div>
+    <div class="cards">
+      <div class="card">
+        <h3>01. Join</h3>
+        <p>Create your account when registration becomes available.</p>
+      </div>
+      <div class="card">
+        <h3>02. Complete Tasks</h3>
+        <p>Choose an available task and submit your work.</p>
+      </div>
+      <div class="card">
+        <h3>03. Get Paid</h3>
+        <p>Receive payment for approved and funded work.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="heading">
+      <h2>Contact EarnNova</h2>
+      <p>Have a question? Contact our team.</p>
+    </div>
+    <p>Email: your-email@example.com</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 EarnNova. All rights reserved.</p>
+  <p>Work Smart. Earn More.</p>
+</footer>
+
+</body>
+</html>
